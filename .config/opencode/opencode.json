@@ -8,11 +8,13 @@
       "notion": {
         "type": "remote",
         "url": "https://mcp.notion.com/mcp",
+        "codemode": true,
         "disabled": true
       },
       "linear": {
         "type": "remote",
         "url": "https://mcp.linear.app/mcp",
+        "codemode": true,
         "disabled": true
       }
     }
@@ -31,6 +33,9 @@
         },
         "claude-opus-4-8-lb": {
           "name": "claude-opus-4-8-lb"
+        },
+        "anthropic/claude-opus-5-5": {
+          "name": "anthropic/claude-opus-5-5"
         },
         "gpt-6-sol": {
           "name": "gpt-6-sol"
